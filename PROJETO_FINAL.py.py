@@ -1,4 +1,3 @@
-# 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
 # # =====================================================================
 # PROJETO FINAL: DASHBOARD DE PRODUÇÃO COM IA (Versão Completa)
 # =====================================================================
